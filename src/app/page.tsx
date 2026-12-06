@@ -1,5 +1,5 @@
 import { Band, ContentBlock } from "@/components/blocks/ContentBlock";
-import { Journey, Stats } from "@/components/blocks/Sections";
+import { Clients, Journey, Reviews, Stats } from "@/components/blocks/Sections";
 import { CircleItem, CoffeeCircle } from "@/components/menu/CircleItem";
 import { Reveal } from "@/components/motion/primitives";
 import { Pill } from "@/components/ui/Pill";
@@ -139,9 +139,12 @@ export default async function Home() {
           text="Bunna veut dire « café » en amharique. Tout a commencé en 2013 avec une première maison à Djibouti."
           ctas={[{ href: "/histoire", label: "Notre histoire" }]}
         />
+
+        <Clients />
       </div>
 
-      <Stats tone="paper" />
+      <Reviews />
+      <Stats />
     </>
   );
 }

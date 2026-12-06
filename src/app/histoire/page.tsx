@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { ContentBlock } from "@/components/blocks/ContentBlock";
-import { Stats } from "@/components/blocks/Sections";
+import { Clients, Stats } from "@/components/blocks/Sections";
 import { Reveal, RevealItem, Stagger } from "@/components/motion/primitives";
 import { PILLARS } from "@/data/content";
 
@@ -68,7 +68,8 @@ export default function HistoirePage() {
         ctas={[{ href: "/maisons", label: "Nos maisons" }]}
       />
 
-      <Stats />
+      <Clients />
+      <Stats tone="paper" />
     </div>
   );
 }

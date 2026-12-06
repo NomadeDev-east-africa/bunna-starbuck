@@ -38,3 +38,31 @@ export const PILLARS = [
   { title: "La cuisine", text: "Du petit-déjeuner au dîner, une carte simple et généreuse." },
   { title: "Les gens", text: "Des équipes formées avec soin, et des maisons pensées pour se retrouver." },
 ];
+
+/* Références clients, reprises du site actuel (bunnahouse.com). */
+export const CLIENTS = [
+  { name: "Sheraton Hotels & Resorts", logo: "/images/clients/sheraton.png", w: 480, h: 480 },
+  { name: "UNICEF", logo: "/images/clients/unicef.png", w: 480, h: 474 },
+  { name: "PNUD (UNDP)", logo: "/images/clients/pnud.png", w: 480, h: 730 },
+  { name: "Djibouti Ports & Free Zones Authority", logo: "/images/clients/djibouti-ports.jpg", w: 480, h: 413 },
+  { name: "Bank of Africa", logo: "/images/clients/bank-of-africa.jpg", w: 480, h: 137 },
+];
+
+/* Avis clients (5 étoiles) repris du site actuel, traduits de l'anglais ; `original` = texte d'origine. */
+export const REVIEWS = [
+  {
+    text: "Si vous êtes de passage à Djibouti sans avoir goûté le café de Bunna, vous avez vraiment manqué quelque chose. Ils servent le meilleur café de Djibouti, avec des grains éthiopiens. Tellement aromatique.",
+    original: "If you are visiting Djibouti and not tasted the coffee of Bunna, you really missed it. The serve best coffee in Djibouti. The use Ethiopian beans, it's so aromatic",
+    author: "Swaraj Shahid",
+  },
+  {
+    text: "Agréablement surpris par la qualité du service. L'ambiance est calme.",
+    original: "I'm pleasantly surprised by the quality of the service. The atmosphere is calm",
+    author: "Abdi Rizzak",
+  },
+  {
+    text: "Les croissants étaient feuilletés, parfaits ! Le café était superbe ! Nous reviendrons sans hésiter.",
+    original: "The croissants were flaky and perfect! The coffee was superb! We will definitely be visiting more often",
+    author: "Ilyas Mohamed",
+  },
+];

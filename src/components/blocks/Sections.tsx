@@ -1,5 +1,6 @@
-import { Counter, RevealItem, Stagger } from "@/components/motion/primitives";
-import { JOURNEY, STATS } from "@/data/content";
+import Image from "next/image";
+import { Counter, Reveal, RevealItem, Stagger } from "@/components/motion/primitives";
+import { CLIENTS, JOURNEY, REVIEWS, STATS } from "@/data/content";
 
 /* Chiffres clés, comptés une fois à l'apparition */
 export function Stats({ tone = "white" }: { tone?: "white" | "paper" }) {
@@ -71,5 +72,63 @@ export function Journey() {
         </RevealItem>
       ))}
     </Stagger>
+  );
+}
+
+/* « Ils nous font confiance » : les références clients, en couleur sur fond blanc */
+export function Clients() {
+  return (
+    <section className="mx-auto w-full max-w-[1440px] px-4 py-10 md:px-10 md:py-14">
+      <Reveal className="text-center">
+        <h2 className="text-[1.75rem] font-semibold text-house">Ils nous font confiance</h2>
+        <p className="mt-2 text-lg text-ink-soft">Hôtels, institutions et entreprises, à Djibouti.</p>
+      </Reveal>
+      <Stagger
+        as="ul"
+        gap={0.06}
+        className="mx-auto mt-10 grid max-w-5xl grid-cols-2 items-center gap-x-6 gap-y-10 sm:grid-cols-3 md:grid-cols-5"
+      >
+        {CLIENTS.map((c) => (
+          <RevealItem as="li" key={c.name} className="flex h-24 items-center justify-center last:col-span-2 sm:last:col-span-1">
+            <Image
+              src={c.logo}
+              alt={c.name}
+              width={c.w}
+              height={c.h}
+              sizes="160px"
+              className="max-h-full w-auto max-w-[150px] object-contain mix-blend-multiply"
+            />
+          </RevealItem>
+        ))}
+      </Stagger>
+    </section>
+  );
+}
+
+/* « Ce que disent nos clients » : trois avis en cartes */
+export function Reviews() {
+  return (
+    <section className="bg-paper">
+      <div className="mx-auto max-w-[1440px] px-4 py-12 md:px-10 md:py-16">
+        <Reveal className="text-center">
+          <h2 className="text-[1.75rem] font-semibold text-house">Ce que disent nos clients</h2>
+        </Reveal>
+        <Stagger as="ul" className="mx-auto mt-10 grid max-w-6xl gap-4 md:grid-cols-3 md:gap-6">
+          {REVIEWS.map((r) => (
+            <RevealItem as="li" key={r.author} className="flex flex-col rounded-xl bg-white p-7 shadow-[0_2px_8px_rgba(0,0,0,0.06)]">
+              <p className="text-lg tracking-[0.15em] text-gold-deep" aria-label="5 étoiles sur 5">
+                ★★★★★
+              </p>
+              <blockquote className="mt-4 flex-1 text-[1.0625rem] leading-relaxed text-ink" lang="fr" title={r.original}>
+                « {r.text} »
+              </blockquote>
+              <p className="mt-6 font-semibold text-house">{r.author}</p>
+              <p className="text-sm text-ink-soft">Djibouti</p>
+            </RevealItem>
+          ))}
+        </Stagger>
+        <p className="mt-6 text-center text-xs text-ink-soft">Avis clients traduits de l&apos;anglais.</p>
+      </div>
+    </section>
   );
 }
