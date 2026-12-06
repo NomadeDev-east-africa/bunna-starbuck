@@ -48,21 +48,19 @@ export const CLIENTS = [
   { name: "Bank of Africa", logo: "/images/clients/bank-of-africa.jpg", w: 480, h: 137 },
 ];
 
-/* Avis clients (5 étoiles) repris du site actuel, traduits de l'anglais ; `original` = texte d'origine. */
+/* Avis clients (5 étoiles) repris du site actuel, cités en version originale.
+   Seules retouches : « They » au lieu de « The », espaces avant la ponctuation retirées. */
 export const REVIEWS = [
   {
-    text: "Si vous êtes de passage à Djibouti sans avoir goûté le café de Bunna, vous avez vraiment manqué quelque chose. Ils servent le meilleur café de Djibouti, avec des grains éthiopiens. Tellement aromatique.",
-    original: "If you are visiting Djibouti and not tasted the coffee of Bunna, you really missed it. The serve best coffee in Djibouti. The use Ethiopian beans, it's so aromatic",
+    text: "If you are visiting Djibouti and not tasted the coffee of Bunna, you really missed it. They serve best coffee in Djibouti. They use Ethiopian beans, it's so aromatic.",
     author: "Swaraj Shahid",
   },
   {
-    text: "Agréablement surpris par la qualité du service. L'ambiance est calme.",
-    original: "I'm pleasantly surprised by the quality of the service. The atmosphere is calm",
+    text: "I'm pleasantly surprised by the quality of the service. The atmosphere is calm.",
     author: "Abdi Rizzak",
   },
   {
-    text: "Les croissants étaient feuilletés, parfaits ! Le café était superbe ! Nous reviendrons sans hésiter.",
-    original: "The croissants were flaky and perfect! The coffee was superb! We will definitely be visiting more often",
+    text: "The croissants were flaky and perfect! The coffee was superb! We will definitely be visiting more often.",
     author: "Ilyas Mohamed",
   },
 ];

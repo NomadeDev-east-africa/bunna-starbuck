@@ -119,15 +119,15 @@ export function Reviews() {
               <p className="text-lg tracking-[0.15em] text-gold-deep" aria-label="5 étoiles sur 5">
                 ★★★★★
               </p>
-              <blockquote className="mt-4 flex-1 text-[1.0625rem] leading-relaxed text-ink" lang="fr" title={r.original}>
-                « {r.text} »
+              <blockquote className="mt-4 flex-1 text-[1.0625rem] leading-relaxed text-ink" lang="en">
+                “{r.text}”
               </blockquote>
               <p className="mt-6 font-semibold text-house">{r.author}</p>
               <p className="text-sm text-ink-soft">Djibouti</p>
             </RevealItem>
           ))}
         </Stagger>
-        <p className="mt-6 text-center text-xs text-ink-soft">Avis clients traduits de l&apos;anglais.</p>
+        <p className="mt-6 text-center text-xs text-ink-soft">Avis clients cités en version originale.</p>
       </div>
     </section>
   );
